@@ -1,4 +1,4 @@
-# Maths quiz 🖩
+# 🧮 Maths quiz 🧮
 This is a simple Maths quiz that will ask you a few simple maths questions with a bonus number based question at the end
 
 # quiz_data
