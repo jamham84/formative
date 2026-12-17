@@ -1,4 +1,5 @@
-# Formative
+# Maths quiz 🖩
+This is a simple Maths quiz that will ask you a few simple maths questions with a bonus number based question at the end
 
 # quiz_data
 Contains the data needed for the quiz, it sets out the questions, answers and a message for the user if they are right or wrong.
