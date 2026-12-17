@@ -1,4 +1,4 @@
-from backend import (
+from quiz_data import (
     ask_questions, # This will load up the questions
     check_the_answers, # This will check the answers
     give_feedback, # This will give the feedback after each answer
